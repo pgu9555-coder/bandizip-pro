@@ -1,0 +1,7 @@
+# 发布包里的二进制不进 git
+*.zip
+*.exe
+app/python/
+.ghtoken
+__pycache__/
+*.log
